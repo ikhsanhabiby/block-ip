@@ -15,9 +15,6 @@ sudo apt install -y dsniff iptables iproute2
 git clone https://github.com/ikhsanhabiby/block-ip.git
 cd ~/block-ip
 chmod +x block-ip.sh
-git add .
-git commit -m "new banner, keep full interactive flow"
-git push
 ```
 
 ## Use
