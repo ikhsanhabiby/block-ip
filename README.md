@@ -15,3 +15,12 @@ sudo apt install -y dsniff iptables iproute2
 git clone https://github.com/ikhsanhabiby/block-ip.git
 cd block-ip
 chmod +x block-ip.sh
+```
+
+## Use
+sudo bash block-ip.sh 192.168.xxx wlan0
+
+## Stop
+sudo pkill arpspoof
+sudo iptables -F FORWARD
+sudo iptables -P FORWARD ACCEPT
