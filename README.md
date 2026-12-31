@@ -18,9 +18,11 @@ chmod +x block-ip.sh
 ```
 
 ## Use
+```bash
 sudo bash block-ip.sh 192.168.xxx wlan0
-
+```
 ## Stop
+```bash
 sudo pkill arpspoof
 sudo iptables -F FORWARD
 sudo iptables -P FORWARD ACCEPT
