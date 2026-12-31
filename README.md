@@ -15,6 +15,7 @@ sudo apt install -y dsniff iptables iproute2
 git clone https://github.com/ikhsanhabiby/block-ip.git
 cd ~/block-ip
 chmod +x block-ip.sh
+bash block-ip.sh
 ```
 
 ## Use
