@@ -12,6 +12,6 @@ Blokir total satu IP di LAN dari Kali Linux (semua app + WARP Cloudflare).
 ```bash
 sudo apt update
 sudo apt install -y dsniff iptables iproute2
-git clone https://github.com/<USER>/blok-ip.git](https://github.com/ikhsanhabiby/block-ip.git
+git clone https://github.com/ikhsanhabiby/block-ip.git
 cd block-ip
 chmod +x block-ip.sh
